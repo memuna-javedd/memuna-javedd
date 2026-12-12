@@ -1,0 +1,49 @@
+# Edit this file to change the Skills section, then commit it.
+# The image rebuilds itself within a minute or two.
+#
+# [Name]  starts a new group
+# +       a skill you use regularly   (filled chip)
+# -       a skill you know but use less often   (outlined chip)
+# One skill per line. Lines starting with # are ignored.
+
+[AI and machine learning]
++ Linear regression
++ Logistic regression
++ Gradient descent
++ Cost functions
++ Feature standardization
++ Feedforward neural networks
+- CNNs
+- Transfer learning
+- Model evaluation
+
+[Libraries]
++ scikit-learn
++ TensorFlow
++ Keras
+- PyTorch
+- OpenCV
+
+[Data]
++ NumPy
++ Pandas
++ Matplotlib
++ SQL
+
+[Languages]
++ Python
+- Java
+- C++
+- C
+- HTML
+- Assembly
+
+[Deployment]
+- FastAPI
+
+[Tools]
++ Git
++ GitHub
++ VS Code
++ Jupyter
++ Google Colab
