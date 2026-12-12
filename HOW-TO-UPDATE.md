@@ -1,6 +1,6 @@
 # How the profile image updates
 
-The whole profile is one image, `assets/profile-dark.svg` and `assets/profile-light.svg`.
+The profile is two images (banner, then About, Skills and GitHub activity) in `assets/`, each with a light and a dark version.
 A GitHub Action rebuilds it every day and whenever you edit `skills.txt`.
 
 ## Change skills
