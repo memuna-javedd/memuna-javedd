@@ -41,17 +41,8 @@
 <div align="center">
  
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=memuna-javedd&hide_border=true&hide_current_streak=true&hide_longest_streak=true&background=0E1316&ring=B2D8E0&fire=B2D8E0&currStreakLabel=B2D8E0&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=9FB4BA">
-  <img alt="Total contributions" src="https://streak-stats.demolab.com?user=memuna-javedd&hide_border=true&hide_current_streak=true&hide_longest_streak=true&background=F5FAFB&ring=5FA3B5&fire=5FA3B5&currStreakLabel=131315&sideLabels=131315&currStreakNum=52666C&sideNums=52666C&dates=52666C">
-</picture>
- 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=memuna-javedd&hide_border=true&include_all_commits=true&hide=stars,prs,issues,contribs&show_icons=true&card_width=300&bg_color=0E1316&title_color=B2D8E0&text_color=C9D1D9&icon_color=B2D8E0">
-  <img alt="Total commits" height="150" src="https://github-readme-stats.vercel.app/api?username=memuna-javedd&hide_border=true&include_all_commits=true&hide=stars,prs,issues,contribs&show_icons=true&card_width=300&bg_color=F5FAFB&title_color=131315&text_color=52666C&icon_color=5FA3B5">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=memuna-javedd&layout=compact&hide_border=true&card_width=300&bg_color=0E1316&title_color=B2D8E0&text_color=C9D1D9&icon_color=B2D8E0">
-  <img alt="Most used languages" height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=memuna-javedd&layout=compact&hide_border=true&card_width=300&bg_color=F5FAFB&title_color=131315&text_color=52666C&icon_color=5FA3B5">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-stats-dark.svg">
+  <img alt="GitHub: 130 contributions in the last year, 92 public commits, Jupyter Notebook as main language" src="assets/github-stats-dark.svg" width="100%">
 </picture>
  
 <br>
