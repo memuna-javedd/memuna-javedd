@@ -7,7 +7,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Memuna Javed. Software engineering student and aspiring ML engineer." src="assets/banner-light.svg" width="100%">
+  <img alt="Memuna Javed. Software engineering student and aspiring ML engineer." src="assets/banner-dark.svg" width="100%">
 </picture>
 
 <br>
@@ -28,7 +28,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
-  <img alt="Skills grouped by area: AI and machine learning, libraries, data, languages, deployment and tools." src="assets/skills-light.svg" width="100%">
+  <img alt="Skills grouped by area: AI and machine learning, libraries, data, languages, deployment and tools." src="assets/skills-dark.svg" width="100%">
 </picture>
 
 <div align="center"><img src="assets/divider.svg" width="640" alt=""></div>
