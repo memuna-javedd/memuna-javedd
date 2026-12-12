@@ -127,7 +127,7 @@ def heading(y, title, c):
 
 def render(theme, stats, groups):
     c = THEMES[theme]
-    logo = base64.b64encode((ROOT / "assets" / "logo-mark.png").read_bytes()).decode()
+    logo = base64.b64encode((ROOT / "assets" / "logo-original.png").read_bytes()).decode()
     body = []
 
     # ---- banner (0..340)
