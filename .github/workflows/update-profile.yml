@@ -26,7 +26,7 @@ jobs:
           # Add a repo secret called PROFILE_TOKEN (a personal access token) if you
           # want private contributions counted. Without it, public ones are counted.
           GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
-        run: python build_profile.py
+        run: python scripts/build_profile.py
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
