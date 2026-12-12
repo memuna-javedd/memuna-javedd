@@ -26,6 +26,7 @@ TAGLINE = [
 # -----------------------------------------------------------------------------
 
 BLUE = "#B2D8E0"
+PINK = "#FC0FC0"  # shocking pink
 INK = "#131315"
 FONT = "font-family=\"'Segoe UI', 'Helvetica Neue', Arial, sans-serif\""
 W = 1200
@@ -125,33 +126,47 @@ def heading(y, title, c):
     return s, y + 48 + 30
 
 
-def render(theme, stats, groups):
-    c = THEMES[theme]
-    logo = base64.b64encode((ROOT / "assets" / "logo-original.png").read_bytes()).decode()
-    body = []
+def svg_open(h, c, label, defs=""):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{h}" '
+            f'viewBox="0 0 {W} {h}" role="img" aria-label="{esc(label)}"><defs>{defs}</defs>'
+            f'<rect width="{W}" height="{h}" rx="24" fill="{c["bg"]}"/>')
 
-    # ---- banner (0..340)
-    BH = 340
-    body.append(
-        f'<g clip-path="url(#top)" opacity="{".6" if theme == "dark" else "1"}" fill="none" transform="rotate(-14 1010 170)">'
+
+def svg_close(h, c):
+    return f'<rect x=".5" y=".5" width="{W - 1}" height="{h - 1}" rx="23.5" fill="none" stroke="{c["line"]}"/></svg>'
+
+
+def render_banner(theme):
+    c = THEMES[theme]
+    logo = base64.b64encode((ROOT / "assets" / "logo-mark.png").read_bytes()).decode()
+    H = 340
+    body = [
+        f'<g clip-path="url(#card)"><g opacity="{".6" if theme == "dark" else "1"}" fill="none" transform="rotate(-14 1010 170)">'
         f'<ellipse cx="1175" cy="178" rx="150" ry="205" stroke="{BLUE}" stroke-width="46" opacity=".55"/>'
-        f'<ellipse cx="1150" cy="165" rx="150" ry="205" stroke="{c["ring_ink"]}" stroke-width="30" opacity="{c["ring_op"]}"/></g>')
-    body.append(f'<rect x="0" y="{BH - 90}" width="{W}" height="90" fill="url(#fade)"/>')
-    body.append(f'<rect x="64" y="52" width="236" height="236" rx="30" fill="#EAF4F6"/>')
+        f'<ellipse cx="1150" cy="165" rx="150" ry="205" stroke="{c["ring_ink"]}" stroke-width="30" opacity="{c["ring_op"]}"/></g></g>',
+        '<rect x="64" y="52" width="236" height="236" rx="30" fill="#EAF4F6"/>',
+    ]
     lw, lh = 295 * 0.62, 360 * 0.62
     body.append(f'<image x="{64 + (236 - lw) / 2:.1f}" y="{52 + (236 - lh) / 2:.1f}" width="{lw:.1f}" height="{lh:.1f}" '
                 f'xlink:href="data:image/png;base64,{logo}"/>')
     body.append(f'<text x="344" y="164" font-size="64" font-weight="600" letter-spacing="-1" fill="{c["tx"]}" {FONT}>{esc(NAME)}</text>')
     body.append(f'<text x="344" y="220" font-size="30" font-weight="600" fill="{c["sub"]}" {FONT}>{esc(EMAIL)}</text>')
+    defs = f'<clipPath id="card"><rect width="{W}" height="{H}" rx="24"/></clipPath>'
+    return svg_open(H, c, f"{NAME}, {EMAIL}", defs) + "".join(body) + svg_close(H, c)
+
+
+def render_main(theme, stats, groups):
+    c = THEMES[theme]
+    body = []
 
     # ---- about
-    y = BH + 10
+    y = 14
     h, y = heading(y, "About", c)
     body.append(h)
     y += 18
     for line in TAGLINE:
         parts = f'<tspan fill="{BLUE}" font-weight="400"> | </tspan>'.join(
-            f'<tspan fill="{c["tx"]}">{esc(t)}</tspan>' for t in line)
+            f'<tspan fill="{PINK}">{esc(t)}</tspan>' for t in line)
         body.append(f'<text x="{W / 2:.0f}" y="{y + 16}" text-anchor="middle" font-size="24" font-weight="700" '
                     f'letter-spacing="-0.3" {FONT} xml:space="preserve">{parts}</text>')
         y += 44
@@ -201,7 +216,7 @@ def render(theme, stats, groups):
 
     def big(x, n):
         return (f'<text x="{x}" y="{y + 84}" text-anchor="middle" font-size="60" font-weight="700" '
-                f'letter-spacing="-1" fill="{c["tx"]}" {FONT}>{n:,}</text>')
+                f'letter-spacing="-1" fill="{PINK}" {FONT}>{n:,}</text>')
 
     def note(x, t):
         return f'<text x="{x}" y="{y + 126}" text-anchor="middle" font-size="16" fill="{c["sub"]}" {FONT}>{esc(t)}</text>'
@@ -216,8 +231,7 @@ def render(theme, stats, groups):
     bx, bw, by = 880, 240, y + 92
     body.append(f'<rect x="{bx}" y="{by}" width="{bw}" height="8" rx="4" fill="{c["line"]}"/>')
     shades = [BLUE, "#8FC1CE", "#6AA5B5"]
-    clip_id = "lbar"
-    body.append(f'<clipPath id="{clip_id}"><rect x="{bx}" y="{by}" width="{bw}" height="8" rx="4"/></clipPath><g clip-path="url(#{clip_id})">')
+    body.append(f'<clipPath id="lbar"><rect x="{bx}" y="{by}" width="{bw}" height="8" rx="4"/></clipPath><g clip-path="url(#lbar)">')
     cx = bx
     for (n, p), col in zip(langs, shades):
         wseg = bw * p / 100
@@ -229,23 +243,16 @@ def render(theme, stats, groups):
     body.append(note(1000, sub))
     y += 130 + 44
 
-    H = y
-    head = (f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" '
-            f'viewBox="0 0 {W} {H}" role="img" aria-label="{esc(NAME)}: about, skills and GitHub activity">'
-            f'<defs><clipPath id="top"><path d="M0,24 A24,24 0 0 1 24,0 H{W - 24} A24,24 0 0 1 {W},24 V{BH} H0 Z"/></clipPath>'
-            f'<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{c["bg"]}" stop-opacity="0"/>'
-            f'<stop offset="1" stop-color="{c["bg"]}" stop-opacity="1"/></linearGradient></defs>'
-            f'<rect width="{W}" height="{H}" rx="24" fill="{c["bg"]}"/>')
-    tail = f'<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="23.5" fill="none" stroke="{c["line"]}"/></svg>'
-    return head + "".join(body) + tail
+    return svg_open(y, c, f"{NAME}: about, skills and GitHub activity") + "".join(body) + svg_close(y, c)
 
 
 def main():
     stats, groups = get_stats(), read_skills()
     for theme in THEMES:
-        out = ROOT / "assets" / f"profile-{theme}.svg"
-        out.write_text(render(theme, stats, groups), encoding="utf-8")
-        print("wrote", out.relative_to(ROOT))
+        for name, svg in (("banner", render_banner(theme)), ("main", render_main(theme, stats, groups))):
+            out = ROOT / "assets" / f"profile-{name}-{theme}.svg"
+            out.write_text(svg, encoding="utf-8")
+            print("wrote", out.relative_to(ROOT))
 
 
 if __name__ == "__main__":
