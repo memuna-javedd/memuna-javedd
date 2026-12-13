@@ -32,10 +32,10 @@ Would Love to Connect with Fellow Devs 💬 | Open to Internships
 <p align="center"><img src="assets/divider-activity.svg" width="100%" alt="Activity"></p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&custom_title=Contribution%20Activity&bg_color=101114&color=BFE3EC&line=7FB6C6&point=E8F4F8&area=true&area_color=7FB6C6&hide_border=true" width="100%" alt="GitHub contribution activity graph">
+  <img src="assets/activity-calendar.svg" width="100%" alt="GitHub contribution calendar for the last year">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_rank=true&hide=stars,issues,contribs&include_all_commits=true&custom_title=Commit%20Activity&bg_color=101114&title_color=BFE3EC&text_color=E8F4F8&icon_color=7FB6C6&border_color=2E4852" width="48.5%" alt="GitHub commit statistics">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&langs_count=8&card_width=467&custom_title=Language%20Distribution&bg_color=101114&title_color=BFE3EC&text_color=E8F4F8&border_color=2E4852" width="48.5%" alt="Language distribution across repositories">
+  <img src="assets/commit-stats.svg" width="48.5%" alt="Commit statistics: all-time commits, yearly contributions and streaks">
+  <img src="assets/languages.svg" width="48.5%" alt="Language distribution across public repositories">
 </p>
