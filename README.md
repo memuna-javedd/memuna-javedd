@@ -1,37 +1,30 @@
-<!-- Design system: ink #101114 / pale blue #BFE3EC / mid blue #7FB6C6. Generated assets live in ./assets -->
- 
-<p align="center">
-  <a href="mailto:memuna.javedd@gmail.com"><img src="assets/header.svg" width="100%" alt="Memuna Javed — memuna.javedd@gmail.com"></a>
-</p>
- 
-<p align="center">
-  <a href="https://YOUR-PORTFOLIO-URL"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio"></a>
-  <a href="https://www.kaggle.com/YOUR_KAGGLE_USERNAME"><img src="assets/btn-kaggle.svg" height="40" alt="Kaggle"></a>
-  <a href="https://YOUR-RESUME-URL"><img src="assets/btn-resume.svg" height="40" alt="Resume"></a>
-  <a href="mailto:memuna.javedd@gmail.com"><img src="assets/btn-email.svg" height="40" alt="Email"></a>
-</p>
- 
-<p align="center"><img src="assets/divider-about.svg" width="100%" alt="About"></p>
- 
-<h3 align="center">
-Aspiring ML Engineer | BE Software Engineering @ NUST'29 | Merit Scholar, 3.83/4.0 CGPA |<br>
-Would Love to Connect with Fellow Devs 💬 | Open to Internships
-</h3>
- 
-<p align="center"><img src="assets/divider-skills.svg" width="100%" alt="Skills"></p>
- 
-<p align="center">
-  <img src="assets/skills.svg" width="100%" alt="Technical skills in six groups: AI and ML, Libraries, Data, Deployment, Languages and Tools">
-</p>
- 
-<p align="center"><img src="assets/divider-activity.svg" width="100%" alt="Activity"></p>
- 
-<p align="center">
-  <img src="assets/activity-calendar.svg" width="100%" alt="GitHub contribution calendar for the last year">
-</p>
- 
-<p align="center">
-  <img src="assets/commit-stats.svg" width="48.5%" alt="Commit statistics: all-time commits, yearly contributions and streaks">
-  <img src="assets/languages.svg" width="48.5%" alt="Language distribution across public repositories">
-</p>
- 
+<!-- Skills -->
+
+# 🔧SKILLS
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td width="26%" valign="middle"><b>AI &amp; ML</b></td>
+      <td>Machine Learning, Deep Learning, Neural Networks, Model Evaluation,<br>Data Cleaning, Data Preprocessing, EDA, Data Visualization, Feature Engineering, Statistical Analysis</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td valign="middle"><b>Languages &amp; Libraries</b></td>
+      <td>Python (NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, TensorFlow, PyTorch), Java, SQL, C++</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td valign="middle"><b>Deployment</b></td>
+      <td>Flask, FastAPI</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td valign="middle"><b>Tools</b></td>
+      <td>Git, GitHub, Jupyter Notebook, VS Code, Kaggle, SQL Server</td>
+    </tr>
+  </tbody>
+</table>
