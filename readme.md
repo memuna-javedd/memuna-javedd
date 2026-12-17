@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="readme_assets/intro_banner_v2.svg" alt="Memuna Javed - Aspiring ML Engineer" width="100%">
+  <img src="assets/intro_banner_v2.svg" alt="Memuna Javed - Aspiring ML Engineer" width="100%">
 </p>
 
 ---
@@ -16,9 +16,6 @@
 ---
 
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
-</p>
 
 
 
