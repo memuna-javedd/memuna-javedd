@@ -63,4 +63,6 @@
 
 <!--- MY COMMITS -->
 
+![3D Contributions](./readme_material/commit_graph/profile-green-animate.svg)
+
 <!--- LET'S CONNECT -->
