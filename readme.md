@@ -14,8 +14,9 @@
   <a href="YOUR_PORTFOLIO_URL"><img src="readme_material/social_link_buttons/portfolio.svg" height="50" alt="Portfolio"></a>
 </p>
 
+<br>
+<br>
 
-      
 <!--- TECHNICAL SKILLS -->
 
 <h1 align="center">TECHNICAL SKILLS</h1>
@@ -46,8 +47,12 @@
     <td>Git, GitHub, Kaggle, Google Colab</td>
   </tr>
 </table>
-
-<!--- CERTIFICATIONS -->
     </tr>
   </tbody>
 </table>
+
+<!--- CERTIFICATIONS -->
+
+<h1 align="center">CERTIFICATIONS</h1>
+
+- [Machine Learning Specialization](https://coursera.org/share/e6a161de5aca87cbd7cfd3a8bcba1c6e) — DeepLearning.AI & Stanford Online (Coursera)
