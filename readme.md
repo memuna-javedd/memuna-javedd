@@ -63,6 +63,10 @@
 
 <!--- MY COMMITS -->
 
+<h1 align="center">MY COMMITS</h1>
+
 ![3D Contributions](./readme_material/commit_graph/profile-green-animate.svg)
+
+<br>
 
 <!--- LET'S CONNECT -->
