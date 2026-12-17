@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="readme_assests/intro_banner_v2.svg" alt="Memuna Javed - Aspiring ML Engineer" width="100%">
+</p>
+
+
+
+
 <!-- Skills -->
 
 # 🔧SKILLS
