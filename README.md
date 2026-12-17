@@ -1,8 +1,19 @@
 <p align="center">
-  <img src="readme_assests/intro_banner_v2.svg" alt="Memuna Javed - Aspiring ML Engineer" width="100%">
+  <img src="readme_assets/intro_banner_v2.svg" alt="Memuna Javed - Aspiring ML Engineer" width="100%">
+</p>
+
+---
+
+<p align="center">
+  <a href="https://github.com/memuna-javedd"><img src="readme_assets/buttons/github.svg" height="46" alt="GitHub"></a>&nbsp;&nbsp;&nbsp;
+  <a href="YOUR_KAGGLE_URL"><img src="readme_assets/buttons/kaggle.svg" height="34" alt="Kaggle"></a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:memuna.javedd@gmail.com"><img src="readme_assets/buttons/email.svg" height="46" alt="Email"></a>&nbsp;&nbsp;&nbsp;
+  <a href="YOUR_RESUME_URL"><img src="readme_assets/buttons/resume.svg" height="46" alt="Resume"></a>&nbsp;&nbsp;&nbsp;
+  <a href="YOUR_PORTFOLIO_URL"><img src="readme_assets/buttons/portfolio.svg" height="46" alt="Portfolio"></a>
 </p>
 
 
+---
 
 
 <p align="center">
