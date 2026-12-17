@@ -1,10 +1,10 @@
-<!--- BANNER -->
+<!--- Banner -->
 
 <p align="center">
   <img src="readme_material/banner/banner.svg" alt="Memuna Javed - Aspiring ML Engineer" width="100%">
 </p>
 
-<!--- SOCIAL LINK BUTTONS -->
+<!--- Social Link Buttons -->
 
 <p align="center">
   <a href="https://github.com/memuna-javedd"><img src="readme_material/social_link_buttons/github.svg" height="50" alt="GitHub"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -17,9 +17,9 @@
 <br>
 <br>
 
-<!--- TECHNICAL SKILLS -->
+<!--- Technical Skills -->
 
-<h1 align="center">TECHNICAL SKILLS</h1>
+<h1 align="center">Technical Skills</h1>
 
 <table>
   <tr>
@@ -53,17 +53,20 @@
 
 <br>
 
-<!--- CERTIFICATIONS -->
+<!--- Certifications -->
 
-<h1 align="center">CERTIFICATIONS</h1>
+<h1 align="center">Certifications</h1>
 
 - [Machine Learning Specialization](https://coursera.org/share/e6a161de5aca87cbd7cfd3a8bcba1c6e) — DeepLearning.AI & Stanford Online (Coursera)
+- [Supervised Machine Learning: Regression and Classification](https://www.coursera.org/account/accomplishments/verify/ENIH4ET0IQDQ) — DeepLearning.AI & Stanford Online (Coursera)
+- [Advanced Learning Algorithms](https://www.coursera.org/account/accomplishments/verify/M0E2KJDLZD1S) — DeepLearning.AI & Stanford Online (Coursera)
+- [Unsupervised Learning, Recommenders, Reinforcement Learning](https://www.coursera.org/account/accomplishments/verify/1NPHPZ41XJDD) — DeepLearning.AI & Stanford Online (Coursera)
 
 <br>
 
-<!--- MY COMMITS -->
+<!--- My Contribution Graph -->
 
-<h1 align="center">MY COMMITS</h1>
+<h1 align="center">My Contribution Graph</h1>
 
 ![3D Contributions](./readme_material/commit_graph/profile-green-animate.svg)
 
