@@ -77,6 +77,6 @@
 <h1 align="center">Come Say Hello</h1>
 
 <a href="mailto:memuna.javedd@gmail.com?subject=Hey%20Memuna%2C%20saw%20your%20GitHub%20%F0%9F%91%8B">
-  <img src="readme_material/hello.svg" alt="Come Say Hello: click to send me a message" width="100%">
+  <img src="readme_material/come_say_hello/hello.svg" alt="Come Say Hello: click to send me a message" width="100%">
 </a>
  
