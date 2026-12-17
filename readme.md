@@ -51,8 +51,16 @@
   </tbody>
 </table>
 
+<br>
+
 <!--- CERTIFICATIONS -->
 
 <h1 align="center">CERTIFICATIONS</h1>
 
 - [Machine Learning Specialization](https://coursera.org/share/e6a161de5aca87cbd7cfd3a8bcba1c6e) — DeepLearning.AI & Stanford Online (Coursera)
+
+<br>
+
+<!--- MY COMMITS -->
+
+<!--- LET'S CONNECT -->
