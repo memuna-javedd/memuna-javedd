@@ -19,6 +19,21 @@ jobs:
           mkdir -p readme_material/commit_graph
           mv -f profile-3d-contrib/* readme_material/commit_graph/
           rmdir profile-3d-contrib
+      - name: Keep only the graph
+        run: |
+          cd readme_material/commit_graph
+          for f in *.svg; do
+            python3 - "$f" <<'EOF'
+          import re, sys
+          p = sys.argv[1]
+          s = open(p, encoding="utf-8").read()
+          s = re.sub(r'<g transform="translate\(980, 284\.5\)">.*?</polygon></g>', '', s, flags=re.S)
+          s = re.sub(r'<g transform="translate\(40, 520\)">.*?</g></g>(?=<g><text)', '', s, flags=re.S)
+          s = re.sub(r'<g><text style="font-size: 32px; font-weight: bold;" x="384".*?</g></svg>', '</svg>', s, flags=re.S)
+          s = s.replace('width="1280" height="850" viewBox="0 0 1280 850"', 'width="1280" height="740" viewBox="0 100 1280 740"', 1)
+          open(p, "w", encoding="utf-8").write(s)
+          EOF
+          done
       - name: Commit and push
         run: |
           git config user.name "github-actions"
