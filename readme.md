@@ -5,11 +5,11 @@
 ---
 
 <p align="center">
-  <a href="https://github.com/memuna-javedd"><img src="readme_assets/buttons/github.svg" height="46" alt="GitHub"></a>&nbsp;&nbsp;&nbsp;
-  <a href="YOUR_KAGGLE_URL"><img src="readme_assets/buttons/kaggle.svg" height="34" alt="Kaggle"></a>&nbsp;&nbsp;&nbsp;
-  <a href="mailto:memuna.javedd@gmail.com"><img src="readme_assets/buttons/email.svg" height="46" alt="Email"></a>&nbsp;&nbsp;&nbsp;
-  <a href="YOUR_RESUME_URL"><img src="readme_assets/buttons/resume.svg" height="46" alt="Resume"></a>&nbsp;&nbsp;&nbsp;
-  <a href="YOUR_PORTFOLIO_URL"><img src="readme_assets/buttons/portfolio.svg" height="46" alt="Portfolio"></a>
+  <a href="https://github.com/memuna-javedd"><img src="assets/buttons/github.svg" height="46" alt="GitHub"></a>&nbsp;&nbsp;&nbsp;
+  <a href="YOUR_KAGGLE_URL"><img src="assets/buttons/kaggle.svg" height="34" alt="Kaggle"></a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:memuna.javedd@gmail.com"><img src="assets/buttons/email.svg" height="46" alt="Email"></a>&nbsp;&nbsp;&nbsp;
+  <a href="YOUR_RESUME_URL"><img src="assets/buttons/resume.svg" height="46" alt="Resume"></a>&nbsp;&nbsp;&nbsp;
+  <a href="YOUR_PORTFOLIO_URL"><img src="assets/buttons/portfolio.svg" height="46" alt="Portfolio"></a>
 </p>
 
 
