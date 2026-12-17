@@ -2,14 +2,16 @@
   <img src="readme_material/banner/banner.svg" alt="Memuna Javed - Aspiring ML Engineer" width="100%">
 </p>
 
-<p align="center">
-  <a href="https://github.com/memuna-javedd"><img src="readme_material/social_link_buttons/github.svg" height="46" alt="GitHub"></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.kaggle.com/memunajavedd"><img src="readme_material/social_link_buttons/kaggle.svg" height="46" alt="Kaggle"></a>&nbsp;&nbsp;&nbsp;
-  <a href="mailto:memuna.javedd@gmail.com"><img src="readme_material/social_link_buttons/email.svg" height="46" alt="Email"></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/memuna-javedd/memuna-javedd/blob/main/Memuna_Javed_Resume.pdf"><img src="readme_material/social_link_buttons/resume.svg" height="46" alt="Resume"></a>&nbsp;&nbsp;&nbsp;
-  <a href="YOUR_PORTFOLIO_URL"><img src="readme_material/social_link_buttons/portfolio.svg" height="46" alt="Portfolio"></a>
-</p>
+---
 
+
+<p align="center">
+  <a href="https://github.com/memuna-javedd"><img src="readme_material/social_link_buttons/github.svg" height="50" alt="GitHub"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.kaggle.com/memunajavedd"><img src="readme_material/social_link_buttons/kaggle.svg" height="50" alt="Kaggle"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/memuna-javedd/memuna-javedd/blob/main/Memuna_Javed_Resume.pdf"><img src="readme_material/social_link_buttons/resume.svg" height="50" alt="Resume"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:memuna.javedd@gmail.com"><img src="readme_material/social_link_buttons/email.svg" height="50" alt="Email"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="YOUR_PORTFOLIO_URL"><img src="readme_material/social_link_buttons/portfolio.svg" height="50" alt="Portfolio"></a>
+</p>
 
 ---
 
