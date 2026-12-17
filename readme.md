@@ -1,9 +1,10 @@
+<!--- BANNER -->
+
 <p align="center">
   <img src="readme_material/banner/banner.svg" alt="Memuna Javed - Aspiring ML Engineer" width="100%">
 </p>
 
----
-
+<!--- SOCIAL LINK BUTTONS -->
 
 <p align="center">
   <a href="https://github.com/memuna-javedd"><img src="readme_material/social_link_buttons/github.svg" height="50" alt="GitHub"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -13,42 +14,40 @@
   <a href="YOUR_PORTFOLIO_URL"><img src="readme_material/social_link_buttons/portfolio.svg" height="50" alt="Portfolio"></a>
 </p>
 
----
 
+      
+<!--- TECHNICAL SKILLS -->
 
+<h1 align="center">TECHNICAL SKILLS</h1>
 
+<table>
+  <tr>
+    <td><b>Programming</b></td>
+    <td>Python</td>
+  </tr>
+  <tr>
+    <td><b>Libraries & Frameworks</b></td>
+    <td>NumPy, Pandas, Matplotlib, Seaborn, scikit-learn, TensorFlow, Streamlit</td>
+  </tr>
+  <tr>
+    <td><b>Machine Learning</b></td>
+    <td>Supervised Learning, Linear Regression, Logistic Regression, Classification, Gradient Descent, Decision Trees, Random Forests, Boosted Trees, Feature Engineering, Model Training and Evaluation</td>
+  </tr>
+  <tr>
+    <td><b>Deep Learning</b></td>
+    <td>Neural Networks</td>
+  </tr>
+  <tr>
+    <td><b>Deployment</b></td>
+    <td>API Development (FastAPI), Docker, Hugging Face Spaces</td>
+  </tr>
+  <tr>
+    <td><b>Tools</b></td>
+    <td>Git, GitHub, Kaggle, Google Colab</td>
+  </tr>
+</table>
 
-
-
-
-
-<!-- Skills -->
-
-# 🔧SKILLS
-
-<table width="100%">
-  <tbody>
-    <tr>
-      <td width="26%" valign="middle"><b>AI &amp; ML</b></td>
-      <td>Machine Learning, Deep Learning, Neural Networks, Model Evaluation,<br>Data Cleaning, Data Preprocessing, EDA, Data Visualization, Feature Engineering, Statistical Analysis</td>
-    </tr>
-  </tbody>
-  <tbody>
-    <tr>
-      <td valign="middle"><b>Languages &amp; Libraries</b></td>
-      <td>Python (NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, TensorFlow, PyTorch), Java, SQL, C++</td>
-    </tr>
-  </tbody>
-  <tbody>
-    <tr>
-      <td valign="middle"><b>Deployment</b></td>
-      <td>Flask, FastAPI</td>
-    </tr>
-  </tbody>
-  <tbody>
-    <tr>
-      <td valign="middle"><b>Tools</b></td>
-      <td>Git, GitHub, Jupyter Notebook, VS Code, Kaggle, SQL Server</td>
+<!--- CERTIFICATIONS -->
     </tr>
   </tbody>
 </table>
