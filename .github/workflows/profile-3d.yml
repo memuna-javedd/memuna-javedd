@@ -30,7 +30,7 @@ jobs:
           s = re.sub(r'<g transform="translate\(980, 284\.5\)">.*?</polygon></g>', '', s, flags=re.S)
           s = re.sub(r'<g transform="translate\(40, 520\)">.*?</g></g>(?=<g><text)', '', s, flags=re.S)
           s = re.sub(r'<g><text style="font-size: 32px; font-weight: bold;" x="384".*?</g></svg>', '</svg>', s, flags=re.S)
-          s = s.replace('width="1280" height="850" viewBox="0 0 1280 850"', 'width="1280" height="740" viewBox="0 100 1280 740"', 1)
+          s = s.replace('width="1280" height="850" viewBox="0 0 1280 850"', 'width="1220" height="710" viewBox="10 130 1220 710"', 1)
           open(p, "w", encoding="utf-8").write(s)
           EOF
           done
