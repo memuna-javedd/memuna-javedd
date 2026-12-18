@@ -82,3 +82,12 @@
   <img src="readme_material/come_say_hello/sayhello.svg" alt="Come Say Hello: click to email Memuna" width="100%">
 </a>
  
+<!--- Drop a Star -->
+
+<p align="center">
+  ⭐ Liked what you saw? Drop a star on this repo! ⭐
+  <br><br>
+  <a href="https://github.com/memuna-javedd/memuna-javedd">
+    <img src="https://img.shields.io/github/stars/memuna-javedd/memuna-javedd?style=social" alt="Star this repo">
+  </a>
+</p>
