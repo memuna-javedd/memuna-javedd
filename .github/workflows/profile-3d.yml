@@ -19,6 +19,10 @@ jobs:
           mkdir -p readme_material/commit_graph
           mv -f profile-3d-contrib/* readme_material/commit_graph/
           rmdir profile-3d-contrib
+      - name: Remove unused files
+        run: |
+          cd readme_material/commit_graph
+          find . -type f ! -name 'profile-green-animate.svg' -delete
       - name: Keep only the graph
         run: |
           cd readme_material/commit_graph
