@@ -68,7 +68,9 @@
 
 <h1 align="center">My Contribution Graph</h1>
 
-![3D Contributions](./readme_material/commit_graph/profile-green-animate.svg)
+<p align="center">
+  <img src="./readme_material/commit_graph/profile-green-animate.svg" alt="3D Contributions" width="600">
+</p>
 
 <br>
 
